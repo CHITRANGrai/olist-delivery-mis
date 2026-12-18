@@ -1,0 +1,32 @@
+:root { color: #1c2830; background: #f4f1ea; font-family: "Source Sans 3", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, select { font: inherit; }
+button { cursor: pointer; }
+.app { max-width: 1100px; margin: 0 auto; padding: 28px 20px 72px; }
+.top { display: flex; justify-content: space-between; gap: 16px; align-items: end; }
+.eyebrow { letter-spacing: 0.14em; text-transform: uppercase; font-size: 12px; color: #9a3412; margin: 0; font-weight: 700; }
+h1 { font-family: "Source Serif 4", serif; font-size: 42px; line-height: 1.05; margin: 6px 0 8px; }
+.lede { max-width: 68ch; color: #3d4a54; margin: 0; }
+.excel { display: inline-flex; flex-direction: column; gap: 2px; background: #1b3a4b; color: white; text-decoration: none; border-radius: 12px; padding: 12px 16px; min-width: 220px; }
+.excel span { font-size: 13px; opacity: 0.8; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0; }
+nav button { border: 1px solid #d5dee3; background: white; border-radius: 999px; padding: 8px 14px; }
+nav button.on { background: #1b3a4b; color: white; border-color: #1b3a4b; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.card, .panel, table { background: white; border: 1px solid #e4ddd0; border-radius: 14px; }
+.card { padding: 14px 16px; }
+.card span { display: block; color: #64748b; font-size: 13px; }
+.card strong { display: block; margin-top: 4px; font-size: 24px; }
+.panel { padding: 16px 18px; margin-top: 14px; }
+.panel h2 { margin: 0 0 8px; font-size: 20px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #f0ebe3; font-size: 14px; }
+.note { background: #1b3a4b; color: #f8f5ef; }
+.note p { margin: 0; line-height: 1.5; }
+.tools { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+select { border: 1px solid #d5dee3; border-radius: 8px; padding: 6px 8px; background: white; }
+@media (max-width: 800px) {
+  .kpis, .top { grid-template-columns: 1fr; display: grid; }
+  h1 { font-size: 32px; }
+}
