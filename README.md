@@ -14,4 +14,4 @@ Source: https://github.com/olist/work-at-olist-data
 
 A delivery is late when the customer delivery date is after the estimated delivery date.
 
-`sql/delivery.sql` is the same cut. The live page reads `public/mis.json`.
+`sql/delivery.sql` is the same cut. The live page reads `public/mis.json` and `public/detail.json`. Delay buckets, cities, and category late rates come from the same delivered-order cut.
