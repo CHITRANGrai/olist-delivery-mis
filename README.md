@@ -6,6 +6,8 @@ A delivery pack built from the Brazilian E-Commerce Public Dataset by Olist. The
 
 Source: https://github.com/olist/work-at-olist-data
 
+The raw CSV files are not stored in this repository. Download them from that source into `data/raw/` before running `build.py` or `enrich.py`. The Excel workbook, SQL, and dashboard files in this repo are the finished MIS.
+
 ## Excel
 
 - **Customers** is the lookup master.
